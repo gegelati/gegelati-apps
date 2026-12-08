@@ -18,3 +18,15 @@
 	path = gridworld
 	url = git@github.com:gegelati/app-gridworld.git
 	branch = main
+[submodule "ale"]
+	path = arcade-learning-environment
+	url = https://github.com/gegelati/ale-wrapper
+[submodule "lunar-lander"]
+	path = lunar-lander
+	url = https://github.com/gegelati/app-lunarl-lander
+[submodule "mountain-car"]
+	path = mountain-car
+	url = https://github.com/gegelati/app-mountain-car
+[submodule "mujoco-gym"]
+	path = mujoco-gym
+	url = https://github.com/gegelati/app-mujoco-gym
